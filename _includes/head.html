@@ -7,10 +7,10 @@
   <meta property="og:image" content="{{ page.preview }}">
   {% endif %}
 
-  <title>{{ page.title }} :: {{ site.title }}</title>
+  <title>{{ site.title }}</title>
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
 
-  {% seo %}
+  {% seo title=false %}
 
 </head>
