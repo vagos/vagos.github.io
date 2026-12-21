@@ -63,3 +63,6 @@
 
 - date: 2026-12-21
   description: "Come to POPL'27 in Mexico City for our tutorial on [static analysis and type systems for the shell](https://popl27.sigplan.org/details/POPL-2027-tutorials/4/Static-Analysis-and-Type-Systems-for-the-Shell)!"
+
+- date: 2026-12-21
+  description: "I will be giving a talk on **Rehabilitating the Unix and Linux Shell** at [FOSDEM'27](https://fosdem.org/2027/) Main Track!"
