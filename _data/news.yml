@@ -60,3 +60,6 @@
 
 - date: 2026-10-19
   description: "Our SOSP'26 paper **Ahead-of-time Analysis of Shell Program Effects** won a [Best Paper Award](https://sigops.org/s/conferences/sosp/2026/)!"
+
+- date: 2026-12-21
+  description: "Come to POPL'27 in Mexico City for our tutorial on [static analysis and type systems for the shell](https://popl27.sigplan.org/details/POPL-2027-tutorials/4/Static-Analysis-and-Type-Systems-for-the-Shell)!"

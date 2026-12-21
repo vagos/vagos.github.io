@@ -14,6 +14,10 @@
   url: https://github.com/atlas-brown/sash
   description: "Ahead-of-time analysis of shell program effects."
 
+- title: koala
+  url: https://kben.sh
+  description: "Workloads and infrastructure for evaluating shell systems and tools."
+
 - title: shasta
   url: https://github.com/binpash/shasta
   description: "A library for performing AST transformations on shell programs. Supports Bash and POSIX sh."
